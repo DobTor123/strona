@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<title>Sieci komputerowe – Materiały</title>
+<style>
+body {
+margin: 0;
+font-family: Arial, sans-serif;
+background: #eef1f5;
+}
+header {
+background: #2c3e50;
+color: white;
+padding: 20px;
+text-align: center;
+}
+.container {
+max-width: 900px;
+margin: auto;
+padding: 40px;
+}
+.folder, .file {
+background: white;
+padding: 15px 20px;
+margin-bottom: 15px;
+border-radius: 12px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+display: flex;
+align-items: center;
+gap: 15px;
+}
+.icon {
+font-size: 28px;
+}
+a {
+text-decoration: none;
+color: #2c3e50;
+font-size: 18px;
+font-weight: bold;
+}
+a.download-btn {
+margin-left: auto;
+background: #27ae60;
+padding: 8px 16px;
+color: white;
+border-radius: 8px;
+font-size: 15px;
+}
+a.download-btn:hover {
+background: #1e8f4e;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Sieci komputerowe — Folder</h1>
+</header>
+<div class="container">
+
+
+<div class="folder">
+<div class="icon">📁</div>
+<a href="#">Protokóły sieciowe</a>
+</div>
+
+
+<div class="folder">
+<div class="icon">📁</div>
+<a href="#">Adresacja IPv4</a>
+</div>
+
+
+<div class="file">
+<div class="icon">📄</div>
+<span>Instrukcja ćwiczenia 1.pdf</span>
+<a class="download-btn" href="ipv4.pdf" download>Pobierz</a>
+</div>
+
+
+<div class="file">
+<div class="icon">📄</div>
+<span>Konfiguracja routera.txt</span>
+<a class="download-btn" href="router.txt" download>Pobierz</a>
+</div>
+
+
+</div>
+</body>
+</html>

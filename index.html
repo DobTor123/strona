@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8" />
+<title>Strona Logowania</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+display: flex;
+justify-content: center;
+align-items: center;
+height: 100vh;
+background: #f0f0f0;
+margin: 0;
+}
+.box {
+background: white;
+padding: 40px;
+border-radius: 15px;
+box-shadow: 0 0 15px rgba(0,0,0,0.2);
+text-align: center;
+}
+input {
+padding: 10px;
+width: 80%;
+margin-top: 10px;
+font-size: 16px;
+}
+button {
+margin-top: 15px;
+padding: 10px 25px;
+font-size: 16px;
+cursor: pointer;
+border-radius: 8px;
+border: none;
+background: #4CAF50;
+color: white;
+}
+button:hover {
+background: #45a049;
+}
+#error {
+margin-top: 10px;
+color: red;
+font-weight: bold;
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h2>Wpisz hasło, aby kontynuować</h2>
+<input type="password" id="password" placeholder="Hasło" />
+<button onclick="checkPassword()">Wejdź</button>
+<div id="error"></div>
+</div>
+
+
+<script>
+function checkPassword() {
+const pass = document.getElementById("password").value;
+
+
+if (pass === "Bartosz!@#$") {
+window.location.href = "portfolio.html";
+} else if (pass === "qwer$#@!") {
+window.location.href = "uczniowie.html";
+} else {
+document.getElementById("error").textContent = "Błędne hasło!";
+}
+}
+</script>
+</body>
+</html>
